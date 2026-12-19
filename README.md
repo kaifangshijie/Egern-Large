@@ -53,3 +53,6 @@
 - 传这个文件到根目录替换掉旧脚本，模块文件也改了名，要一起传，
   Egern 里删模块重加、桌面小组件删掉重加，选 `IP连通状态-大组件`。
 
+
+> 个人留档仓库仅限个人使用，其他人不得使用！！
+> Personal archive repository for personal use only. Others must not use it!!
