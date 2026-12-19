@@ -3,8 +3,8 @@
 大号专用：显示当前出口 IP 的健康分、AI / 流媒体检测。主数据源是 ipx.al。
 
 **分开的两个项目（2026-12-10 拆开）：**
-- **大号在这里**：`kaifangshijie/Egern-Large`，小组件叫 `IP连通状态-大组件`，当前 **v72**。
-- **中号**：`kaifangshijie/Egern-Medium`，小组件叫 `IP风险`，只显示风险检测和本地/节点 IP，不在这里改。
+- **大号在这里**：`gerencangku/Egern-Large`，小组件叫 `IP连通状态-大组件`，当前 **v72**。
+- **中号**：`gerencangku/Egern-Medium`，小组件叫 `IP风险`，只显示风险检测和本地/节点 IP，不在这里改。
 
 ## 文件
 
@@ -27,7 +27,7 @@
 
 ## 安装
 
-把 `ip-health-widget.js` 传到 GitHub 仓库 `kaifangshijie/Egern-Large` 根目录，
+把 `ip-health-widget.js` 传到 GitHub 仓库 `gerencangku/Egern-Large` 根目录，
 替换掉旧的同名脚本。模块文件不用动（脚本地址没变）。传完后 Egern 里
 删掉模块重加一次（或等 1 小时自动更新），桌面上的大号小组件删掉重加，
 选 `IP连通状态-大组件`。
